@@ -772,8 +772,8 @@ You've now configured your ESP32 Electricity Price Ticker with enterprise-level 
 - ✅ **Cloud integration** for scalability
 
 **Next Steps:**
-1. **[Test Advanced Features](Troubleshooting)** - Verify all customizations work
-2. **[Monitor Performance](Configuration-Guide)** - Check system health
-3. **[Share Your Setup](Showcase)** - Inspire other users with your advanced configuration
+1. **[Test Advanced Features](6-Troubleshooting)** - Verify all customizations work
+2. **[Monitor Performance](4-Configuration-Guide)** - Check system health
+3. **Share Your Setup**: Post your advanced configurations in GitHub Discussions
 
 *Advanced configuration not covered here? The community welcomes your innovations! Share your customizations in [GitHub Discussions](https://github.com/Legolas-2025/esp32-electricity-price-ticker/discussions).*
