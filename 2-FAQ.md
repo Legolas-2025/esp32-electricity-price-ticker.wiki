@@ -11,7 +11,7 @@ Find quick answers to the most common questions about the ESP32 Electricity Pric
 **A:** Prices come directly from the ENTSO-E (European Network of Transmission System Operators) transparency platform, which provides official market data. Prices include VAT and configurable provider fees.
 
 ### Q: Which countries are supported?
-**A:** All 35+ European countries covered by ENTSO-E, including Austria, Belgium, Germany, France, Italy, Spain, Netherlands, and many others. See the [Country Area Codes](Country-Area-Codes) page for the complete list.
+**A:** All 35+ European countries covered by ENTSO-E, including Austria, Belgium, Germany, France, Italy, Spain, Netherlands, and many others. See the [Country Area Codes](5-Country-Area-Codes) page for the complete list.
 
 ### Q: Is this project free to use?
 **A:** Yes! The software is open source under MIT license. ENTSO-E API access is free (requires registration). Hardware costs ~€10-20 for ESP32 board.
@@ -75,7 +75,7 @@ Find quick answers to the most common questions about the ESP32 Electricity Pric
 
 ### Q: What if my country isn't listed?
 **A:** 
-1. Check the [Country Area Codes](Country-Area-Codes) page thoroughly
+1. Check the [Country Area Codes](5-Country-Area-Codes) page thoroughly
 2. Some regions share area codes
 3. Contact us via [issues](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues) for missing countries
 4. ENTSO-E covers most European markets
@@ -137,7 +137,7 @@ Adjust according to your local electricity provider rates.
 - **Notifications**: Push alerts for price thresholds
 
 ### Q: How do I contribute to the project?
-**A:** See our [Contributing Guidelines](Contributing-Guidelines) for:
+**A:** See our [Contributing Guidelines](9-Contributing-Guidelines) for:
 - **Bug reports**: Use GitHub issues
 - **Feature requests**: Submit detailed proposals
 - **Code contributions**: Follow coding standards
@@ -192,8 +192,8 @@ Adjust according to your local electricity provider rates.
 ## 🎯 Still Need Help?
 
 ### Check These Resources:
-1. **[Troubleshooting Guide](Troubleshooting)** - Detailed problem solving
-2. **[Configuration Guide](Configuration-Guide)** - Customization options
+1. **[Troubleshooting Guide](6-Troubleshooting)** - Detailed problem solving
+2. **[Configuration Guide](4-Configuration-Guide)** - Customization options
 3. **[GitHub Issues](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)** - Search existing issues
 4. **[Community Forum](https://github.com/Legolas-2025/esp32-electricity-price-ticker/discussions)** - Ask community
 
