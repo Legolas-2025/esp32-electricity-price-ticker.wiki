@@ -8,20 +8,24 @@ This Wiki contains detailed guides, troubleshooting tips, and community resource
 
 | Guide | Description | Difficulty |
 |-------|-------------|------------|
-| [Quick Start Guide](Quick-Start-Guide) | Get up and running in 5 minutes | ⭐ Beginner |
-| [Installation Instructions](Installation-Instructions) | Detailed step-by-step setup | ⭐⭐ Intermediate |
-| [Configuration Guide](Configuration-Guide) | Customize for your needs | ⭐⭐⭐ Advanced |
-| [Troubleshooting](Troubleshooting) | Solve common problems | ⭐⭐ Intermediate |
-| [FAQ](FAQ) | Frequently asked questions | ⭐ Beginner |
+| [FAQ](2-FAQ) | Frequently asked questions | ⭐ Beginner |
+| [Quick Start Guide](3-Quick-Start-Guide) | Get up and running in 5 minutes | ⭐ Beginner |
+| [Configuration Guide](4-Configuration-Guide) | Customize for your needs | ⭐⭐⭐ Advanced |
+| [Country Area Codes](5-Country-Area-Codes) | Find your country's ENTSO-E area code | ⭐⭐ Intermediate |
+| [Troubleshooting](6-Troubleshooting) | Solve common problems | ⭐⭐ Intermediate |
+| [Advanced Configuration](7-Advanced-Configuration) | Power user features and tweaks | ⭐⭐⭐ Expert |
+| [Home Assistant Automations](8-Home-Assistant-Automations) | Ready-to-use automation examples | ⭐⭐ Advanced |
 
 ## 🌍 Popular Resources
 
 | Resource | Purpose |
 |----------|---------|
-| [Country Area Codes](Country-Area-Codes) | Find your country's ENTSO-E area code |
-| [Home Assistant Automations](Home-Assistant-Automations) | Ready-to-use automation examples |
-| [Advanced Configuration](Advanced-Configuration) | Power user features and tweaks |
-| [Development Setup](Development-Setup) | For contributors and developers |
+| [FAQ](2-FAQ) | Frequently asked questions |
+| [Quick Start Guide](3-Quick-Start-Guide) | 5-minute setup guide |
+| [Configuration Guide](4-Configuration-Guide) | Advanced customization |
+| [Country Area Codes](5-Country-Area-Codes) | European countries reference |
+| [Home Assistant Automations](8-Home-Assistant-Automations) | 19 automation examples |
+| [Contributing Guidelines](9-Contributing-Guidelines) | Community guidelines |
 
 ## ✨ What's New in v2.0.0
 
@@ -49,20 +53,23 @@ This Wiki contains detailed guides, troubleshooting tips, and community resource
 
 ## 💬 Community
 
-- **💡 [Feature Requests](Feature-Requests)**: Suggest new features
-- **🖼️ [Showcase](Showcase)**: Share your setup and projects
-- **🤝 [Contributing](Contributing-Guidelines)**: Help improve the project
+- **🤝 [Contributing Guidelines](9-Contributing-Guidelines)**: Help improve the project
+- **💡 Feature Requests**: [Open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues) to suggest features
+- **🖼️ Showcase**: Share your setup in GitHub Discussions
 - **❓ [Support](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)**: Get help from the community
 
 ## 📚 Documentation Structure
 
 This Wiki is organized to help you at every stage:
 
-1. **Getting Started** → Quick Start Guide for immediate results
-2. **Setup** → Detailed Installation Instructions
-3. **Customization** → Configuration and Advanced guides
-4. **Troubleshooting** → Solutions to common problems
-5. **Community** → Contribute and showcase your work
+1. **Get Started** → FAQ for quick answers
+2. **Setup** → Quick Start Guide for immediate results
+3. **Customize** → Configuration Guide for advanced setup
+4. **Configure** → Country Area Codes for local setup
+5. **Troubleshoot** → Troubleshooting guide for problem solving
+6. **Optimize** → Advanced Configuration for power users
+7. **Automate** → Home Assistant Automations for advanced features
+8. **Contribute** → Contributing Guidelines to help improve the project
 
 ## 🎉 Success Stories
 
@@ -87,9 +94,9 @@ This Wiki is organized to help you at every stage:
 
 ---
 
-**Need help?** Check our [FAQ](FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
+**Need help?** Check our [FAQ](2-FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
 
-**Want to contribute?** See our [Contributing Guidelines](Contributing-Guidelines)!
+**Want to contribute?** See our [Contributing Guidelines](9-Contributing-Guidelines)!
 
 ---
 
