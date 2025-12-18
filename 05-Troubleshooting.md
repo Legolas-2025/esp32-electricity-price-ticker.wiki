@@ -92,7 +92,7 @@ initial_value: abc123-def456-ghi789
 
 **🌍 Fix Country Area Code:**
 1. **Verify Country Code:**
-   - Check [Country Area Codes](5-Country-Area-Codes) wiki
+   - Check [Country Area Codes](04-Country-Area-Codes) wiki
    - Copy exact code (including dashes)
    - Ensure no extra spaces
 
@@ -527,9 +527,9 @@ cp entsoe-hass-compatible-backup.yaml entsoe-hass-compatible.yaml
 **Getting Help:**
 
 1. **Check Resources:**
-   - [FAQ](2-FAQ) - Common questions answered
-   - [Country Area Codes](5-Country-Area-Codes) - Country-specific help
-   - [Configuration Guide](4-Configuration-Guide) - Customization help
+   - [FAQ](01-FAQ) - Common questions answered
+   - [Country Area Codes](04-Country-Area-Codes) - Country-specific help
+   - [Configuration Guide](03-Configuration-Guide) - Customization help
 
 2. **GitHub Issues:**
    - Search existing issues
@@ -598,7 +598,7 @@ Use this checklist when troubleshooting:
 
 **Try These Steps:**
 1. ✅ Read this troubleshooting guide completely
-2. ✅ Check [FAQ](2-FAQ) for common questions
+2. ✅ Check [FAQ](01-FAQ) for common questions
 3. ✅ Search existing GitHub issues
 4. ✅ Test with default configuration
 5. ✅ Enable debug logging for clues
