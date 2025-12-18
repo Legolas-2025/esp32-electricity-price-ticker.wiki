@@ -75,7 +75,7 @@ esphome dashboard
    
    # In globals section:
    api_token: "YOUR_ENTSOE_API_TOKEN"
-   area_code: "YOUR_COUNTRY_CODE"  # See [Country Area Codes](5-Country-Area-Codes) wiki
+   area_code: "YOUR_COUNTRY_CODE"  # See [Country Area Codes](04-Country-Area-Codes) wiki
    timezone: "Your/Timezone"       # e.g., "Europe/Berlin"
    ```
 
@@ -150,10 +150,11 @@ Your ESP32 Electricity Price Ticker is now running!
 
 Now that your basic setup is working:
 
-1. **📖 Read**: [Configuration Guide](4-Configuration-Guide) for customization
-2. **🤖 Set up automations**: See [Home Assistant Automations](8-Home-Assistant-Automations)
-3. **🔧 Advanced features**: Check [Advanced Configuration](7-Advanced-Configuration)
-4. **❓ Need help?**: See [FAQ](2-FAQ) or [Troubleshooting](6-Troubleshooting)
+1. **📖 Read**: [Configuration Guide](03-Configuration-Guide) for customization
+2. **🤖 Set up automations**: See [Home Assistant Automations](07-Home-Assistant-Automations)
+3. **🔧 Advanced features**: Check [Advanced Configuration](06-Advanced-Configuration)
+4. **📋 Reference sensors**: See [List of Sensors](08-List-of-Sensors) for complete reference
+5. **❓ Need help?**: See [FAQ](01-FAQ) or [Troubleshooting](05-Troubleshooting)
 
 ## 💡 Pro Tips
 
@@ -172,4 +173,4 @@ You now have a professional-grade electricity price monitoring system!
 
 **⚡ Happy monitoring!** For detailed guides, explore the other Wiki pages!
 
-*Questions? Check the [FAQ](2-FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)*
+*Questions? Check the [FAQ](01-FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)*
