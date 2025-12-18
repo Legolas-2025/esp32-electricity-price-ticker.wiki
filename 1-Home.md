@@ -1,6 +1,6 @@
-# Home - ⚡ESP32 Electricity Price Ticker Wiki
+#⚡ESP32 Electricity Price Ticker Wiki
 
-Welcome to the comprehensive documentation for the ESP32 Electricity Price Ticker! 🎉
+Welcome to the comprehensive documentation for the ⚡ESP32 Electricity Price Ticker! 🎉
 
 This Wiki contains detailed guides, troubleshooting tips, and community resources to help you get the most out of your electricity price monitoring system.
 
