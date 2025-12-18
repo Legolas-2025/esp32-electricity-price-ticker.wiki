@@ -646,11 +646,12 @@ time:
 
 After configuring your ESP32 Electricity Price Ticker:
 
-1. **[Test Configuration](6-Troubleshooting)** - Verify everything works
-2. **[Set Up Automations](8-Home-Assistant-Automations)** - Create automation rules
-3. **[Monitor System](6-Troubleshooting)** - Check system health
-4. **[Optimize Performance](7-Advanced-Configuration)** - Fine-tune for your setup
+1. **[Test Configuration](05-Troubleshooting)** - Verify everything works
+2. **[Set Up Automations](07-Home-Assistant-Automations)** - Create automation rules
+3. **[Monitor System](05-Troubleshooting)** - Check system health
+4. **[Optimize Performance](06-Advanced-Configuration)** - Fine-tune for your setup
+5. **[Reference Sensors](08-List-of-Sensors)** - Complete sensor documentation
 
-**Need help?** Check our [FAQ](2-FAQ) or [Troubleshooting Guide](6-Troubleshooting)!
+**Need help?** Check our [FAQ](01-FAQ) or [Troubleshooting Guide](05-Troubleshooting)!
 
 *Configuration not covered here? [Open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues) and we'll help!*
