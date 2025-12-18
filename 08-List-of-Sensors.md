@@ -228,9 +228,9 @@ template:
 ## 🎉 Next Steps
 
 Now that you know all available sensors:
-1. **[Home Assistant Automations](8-Home-Assistant-Automations)** - See automation examples using these sensors
-2. **[Configuration Guide](4-Configuration-Guide)** - Learn to customize sensor behavior
-3. **[Troubleshooting](6-Troubleshooting)** - Fix sensor-related issues
+1. **[Home Assistant Automations](07-Home-Assistant-Automations)** - See automation examples using these sensors
+2. **[Configuration Guide](03-Configuration-Guide)** - Learn to customize sensor behavior
+3. **[Troubleshooting](05-Troubleshooting)** - Fix sensor-related issues
 
 ---
 
