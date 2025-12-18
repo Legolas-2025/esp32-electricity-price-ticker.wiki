@@ -553,6 +553,6 @@ automation:
 5. **Test automations** before enabling permanently
 6. **Monitor performance** and refine as needed
 
-**Need help?** Check the [Troubleshooting Guide](6-Troubleshooting) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
+**Need help?** Check the [Troubleshooting Guide](05-Troubleshooting) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
 
 *Happy automating! ⚡🤖*
