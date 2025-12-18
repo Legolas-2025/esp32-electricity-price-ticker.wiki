@@ -206,6 +206,6 @@ Each country has designated TSO (Transmission System Operator):
 3. **Update YAML** → Replace in configuration
 4. **Test setup** → Verify data matches expectations
 
-**Need help?** Check our [FAQ](2-FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
+**Need help?** Check our [FAQ](01-FAQ) or [open an issue](https://github.com/Legolas-2025/esp32-electricity-price-ticker/issues)!
 
 *Last updated: December 18, 2025*
