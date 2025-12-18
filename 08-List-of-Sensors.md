@@ -15,8 +15,8 @@ The ESP32 Electricity Price Ticker produces **17 core sensors** that provide com
 | `Current Electricity Price` | `sensor.entso_e_prices_current_electricity_price` | Real-time 15-minute electricity price |
 | `Next Electricity Price` | `sensor.entso_e_prices_next_electricity_price` | Next 15-minute period price |
 | `Average Electricity Price Today` | `sensor.entso_e_prices_average_electricity_price_today` | Daily average price |
-| `Highest Electricity Price Today` | `sensor.entso_e_prices_highest_electricity_price_today` | Peak price today |
-| `Lowest Electricity Price Today` | `sensor.entso_e_prices_lowest_electricity_price_today` | Lowest price today |
+| `Highest Electricity Price Today` | `sensor.entso_e_prices_highest_electricity_price_today` | Peak 15-minute price today |
+| `Lowest Electricity Price Today` | `sensor.entso_e_prices_lowest_electricity_price_today` | Lowest 15-minute price today |
 
 ### ⏰ Hourly Price Sensors
 
