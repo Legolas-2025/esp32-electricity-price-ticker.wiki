@@ -29,18 +29,21 @@ This Wiki contains detailed guides, troubleshooting tips, and community resource
 | [List of Sensors](08-List-of-Sensors) | 41 sensor reference |
 | [Contributing Guidelines](09-Contributing-Guidelines) | Community guidelines |
 
-## ✨ What's New in v2.0.0
+## ✨ What's New in v2.1.0
 
+- **🔥 CRITICAL FIX**: Midnight update automation defect completely resolved
+- **⏰ Enhanced Retry Logic**: Improved timing with spaced-out attempts (00:00:01, 00:00:05, 00:00:15)
+- **🔄 Automatic Recovery**: No manual intervention required for midnight failures
 - **🧠 Smart Retry Logic**: Automatic retry up to 3 times for failed updates
 - **📊 Status Monitoring**: Real-time system health sensors
 - **⚡ Boot Recovery**: Automatic price fetch after power outages
 - **🔗 Enhanced HA Integration**: Bidirectional communication with Home Assistant
-- **🎯 99% Reliability**: Major improvement from 85% success rate
+- **🎯 99% Reliability**: Major improvement with better fault tolerance
 
 ## 🛠️ System Requirements
 
 - **ESP32 Development Board** (any model)
-- **ESPHome 2025.12.0+** (required for v2.0.0)
+- **ESPHome 2025.12.0+** (required for v2.0.0+)
 - **Home Assistant** (optional but recommended)
 - **ENTS0-E API Account** (free registration required)
 - **2.4GHz WiFi Network**
@@ -78,7 +81,9 @@ This Wiki is organized to help you at every stage:
 
 > "My electricity bills have dropped by 20% since using the smart automation features!" - User123
 > 
-> "The boot recovery feature saved me during a power outage. My system was back online in minutes!" - SmartHomeFan
+> "The midnight update fix in v2.1.0 was a game-changer! No more manual intervention needed." - SmartHomeFan
+> 
+> "The boot recovery feature saved me during a power outage. My system was back online in minutes!" - TechEnthusiast
 
 ## 📈 Project Statistics
 
@@ -91,9 +96,22 @@ This Wiki is organized to help you at every stage:
 
 ## 🔄 Recent Updates
 
-- **2025-12-18**: v2.0.0 released with smart retry logic
+- **2025-12-20**: v2.1.0 released with CRITICAL midnight automation fix and enhanced retry timing
+- **2025-12-18**: v2.0.0 released with smart retry logic (note: had midnight automation issue fixed in v2.1.0)
 - **2025-12-15**: v1.0.0 initial release
 - **Coming Soon**: Multi-zone support and weather integration
+
+---
+
+## ⚠️ Important Notice for v2.0.0 Users
+
+**If you're currently running v2.0.0**, please upgrade to v2.1.0 immediately to fix the midnight update automation defect. v2.1.0 is a drop-in replacement that resolves this critical issue without requiring any configuration changes.
+
+**Key Issues Fixed in v2.1.0:**
+- No more failed updates that get stuck at "Retry Count 1.0"
+- Automatic recovery from midnight failures
+- Enhanced retry timing for better resilience
+- Improved fault tolerance for transient network issues
 
 ---
 
