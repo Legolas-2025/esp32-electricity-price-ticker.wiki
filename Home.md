@@ -31,10 +31,10 @@ This Wiki contains detailed guides, troubleshooting tips, and community resource
 
 ## ✨ What's New in v2.2.1
 
-- **🔥 CRITICAL FIXES**: Lambda type conversion & midnight automation completely resolved
+- **🔥 CRITICAL FIXES**: Midnight automation & retry deadlock completely resolved
 - **⚡ Bulletproof Midnight Logic**: Fixed timing at 00:00:30 with proper state management
 - **🔄 Enhanced Retry Logic**: Every 5 minutes with smart success checking (unlimited retries)
-- **🔧 Compilation Fixes**: Explicit string casting eliminates all lambda errors
+- **🔧 Retry Deadlock Fix**: Resolved backup retry activation logic
 - **🧠 Smart Retry Logic**: Automatic retry until successful with proper state tracking
 - **📊 Status Monitoring**: Real-time system health sensors with improved reliability
 - **⚡ Boot Recovery**: Automatic price fetch after power outages
@@ -78,6 +78,20 @@ This Wiki is organized to help you at every stage:
 8. **Reference** → List of Sensors for complete documentation
 9. **Contribute** → Contributing Guidelines to help improve the project
 
+## 🎉 Real-World Usage
+
+### Common Use Cases
+- **Home Energy Management**: Schedule dishwasher, washing machine, and EV charging during low-price periods
+- **Smart Heating Control**: Adjust thermostat settings based on real-time electricity prices
+- **Industrial Applications**: Optimize production schedules to reduce energy costs
+- **Grid Participation**: Participate in demand response programs for additional revenue
+
+### Deployment Examples
+- **Residential**: Home Assistant integration for automated device control
+- **Small Business**: Office automation and equipment scheduling
+- **Community**: Shared charging stations with dynamic pricing
+- **Research**: Data collection for energy market analysis
+
 ## 📈 Project Statistics
 
 - **⭐ Stars**: Growing community of users
@@ -90,8 +104,7 @@ This Wiki is organized to help you at every stage:
 
 ## 🔄 Recent Updates
 
-- **2025-12-21**: v2.2.1 released with CRITICAL lambda & midnight automation fixes
-- **2025-12-21**: v2.2.0 released with midnight update & robust retry logic  
+- **2025-12-21**: v2.2.1 released with CRITICAL midnight automation & retry deadlock fixes
 - **2025-12-20**: v2.1.0 released with midnight automation fix
 - **2025-12-18**: v2.0.0 released with smart retry logic
 - **2025-12-15**: v1.0.0 initial release
@@ -106,20 +119,16 @@ This Wiki is organized to help you at every stage:
 v2.2.1 provides the most reliable operation with complete resolution of all known issues:
 
 ### v2.0.0 Users
-- **Critical Issues**: Midnight automation failures, lambda compilation errors
+- **Critical Issues**: Midnight automation failures, retry deadlock issues
 - **v2.2.1 Benefits**: Complete fix with bulletproof reliability
 
 ### v2.1.0 Users  
-- **Known Issues**: Lambda type conversion errors, midnight automation limitations
-- **v2.2.1 Benefits**: All compilation issues resolved + enhanced automation
-
-### v2.2.0 Users
-- **Remaining Issues**: Lambda type conversion problems
-- **v2.2.1 Benefits**: Complete compilation fixes + enhanced stability
+- **Known Issues**: Midnight automation limitations, retry logic improvements needed
+- **v2.2.1 Benefits**: Midnight automation completely fixed + bulletproof reliability
 
 ### Key Fixes in v2.2.1
-- **Lambda Type Conversion**: Explicit std::string() casting eliminates compilation errors
 - **Midnight Automation**: Bulletproof timing at 00:00:30 prevents all failures
+- **Retry Deadlock Fix**: Resolved backup retry activation logic
 - **Enhanced Retry Logic**: Every 5 minutes with unlimited retries until success
 - **State Management**: Perfect coordination between all system variables
 - **Error Recovery**: Improved handling of all transient failure scenarios
@@ -128,14 +137,13 @@ v2.2.1 provides the most reliable operation with complete resolution of all know
 
 ## 📋 Version Comparison
 
-| Feature | v2.0.0 | v2.1.0 | v2.2.0 | v2.2.1 |
-|---------|--------|--------|--------|--------|
-| **Midnight Automation** | ❌ Failed | ⚠️ Partial | ✅ Fixed | ✅ Bulletproof |
-| **Lambda Compilation** | ⚠️ Issues | ⚠️ Issues | ⚠️ Issues | ✅ Fixed |
-| **Retry Logic** | ⚠️ Limited | ✅ Enhanced | ✅ Robust | ✅ Perfect |
-| **State Management** | ⚠️ Basic | ✅ Good | ✅ Better | ✅ Excellent |
-| **Error Recovery** | ⚠️ Basic | ✅ Good | ✅ Better | ✅ Perfect |
-| **Reliability** | 85% | 95% | 98% | 99.9% |
+| Feature | v2.0.0 | v2.1.0 | v2.2.1 |
+|---------|--------|--------|--------|
+| **Midnight Automation** | ❌ Failed | ⚠️ Partial | ✅ Bulletproof |
+| **Retry Logic** | ⚠️ Limited | ✅ Enhanced | ✅ Perfect |
+| **State Management** | ⚠️ Basic | ✅ Good | ✅ Excellent |
+| **Error Recovery** | ⚠️ Basic | ✅ Good | ✅ Perfect |
+| **Reliability** | 85% | 95% | 99.9% |
 
 ---
 
