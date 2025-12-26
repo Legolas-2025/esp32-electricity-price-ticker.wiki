@@ -82,7 +82,7 @@ template: !include_dir_merge_list templates/
 
 Restart/Reload: Go to Developer Tools > YAML and click Templates to reload the configuration without a full restart.
 
-## The energy_strategy.yaml code:
+## 📜 The energy_strategy.yaml code:
 
 
 ```bash
