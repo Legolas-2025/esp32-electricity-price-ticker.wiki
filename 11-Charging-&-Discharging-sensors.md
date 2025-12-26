@@ -48,7 +48,7 @@ The core strength of this YAML configuration is the **Zero-Overlap Guarantee**.
 
 ## ⚙️ Operational Info
 
-*   **Data Refresh:** The sensors rely on `sensor.entso_e_prices_..._json`. When new day-ahead prices are released (typically between 13:00 and 15:00), these sensors automatically recalculate the schedule for the following period.
+*   **Data Refresh:** The sensors rely on `sensor.entso_e_prices_entso_e_hourly_prices_eur_kwh_json`. When new prices are pulled from ENTSO-E API (right after midnight), these sensors automatically recalculate the schedule for the following period.
     
 *   **Automation Triggers:** \* Use the **Binary Sensors** as your primary triggers.
     
