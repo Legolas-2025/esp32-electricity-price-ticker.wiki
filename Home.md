@@ -1,4 +1,4 @@
-# ESP32 Electricity Price Ticker - Wiki Home
+# ESP32 Electricity Price Ticker v3.1.1 - Wiki Home
 
 **Project:** ESP32 Electricity Price Ticker v3.1.1
 
