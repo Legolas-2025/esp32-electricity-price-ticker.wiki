@@ -209,31 +209,31 @@ script:
 
 ### Today's Price Monitoring
 
-The system fetches electricity prices for the current day immediately after midnight. Today's price data remains stable throughout the entire day and is only refreshed at the next midnight.
+- The system fetches electricity prices for the current day immediately after midnight. Today's price data remains stable throughout the entire day and is only refreshed at the next midnight.
 
 ### Next Day Forecasting (v3.1.1 NEW)
 
-The v3.1.1 release introduces complete next-day price forecasting. The device automatically fetches next-day prices at 14:00 daily, once the ENTSO-E platform has published the day-ahead market results. This enables users to compare today's and tomorrow's prices in real-time.
+- The v3.1.1 release introduces complete next-day price forecasting. The device automatically fetches next-day prices at 14:00 daily, once the ENTSO-E platform has published the day-ahead market results. This enables users to compare today's and tomorrow's prices in real-time.
 
 ### Data Pipeline Isolation (v3.1.1 NEW)
 
-Today's and next-day data pipelines are completely isolated. This prevents the common issue where all sensors become unavailable during API fetch operations. Today's data remains stable even during next-day updates.
+- Today's and next-day data pipelines are completely isolated. This prevents the common issue where all sensors become unavailable during API fetch operations. Today's data remains stable even during next-day updates.
 
 ### Watchdog Protection (v3.1.1 NEW)
 
-A 20-second HTTP timeout prevents the ESP32 watchdog timer from rebooting the device during slow API responses. This significantly improves stability.
+- A 20-second HTTP timeout prevents the ESP32 watchdog timer from rebooting the device during slow API responses. This significantly improves stability.
 
 ### Boot Recovery (v3.1.1 NEW)
 
-The system handles device restarts gracefully. If the device reboots within the valid next-day data window (14:00-23:00), it automatically attempts to fetch next-day prices.
+- The system handles device restarts gracefully. If the device reboots within the valid next-day data window (14:00-23:00), it automatically attempts to fetch next-day prices.
 
 ### Automatic Retry Logic
 
-The system implements intelligent retry logic that automatically retries failed API fetches every 5 minutes until successful.
+- The system implements intelligent retry logic that automatically retries failed API fetches every 5 minutes until successful.
 
 ### VAT and Fee Calculations
 
-The configuration includes provider fee and VAT calculations applied to the base ENTSO-E price. Adjust these constants in the script section to match your actual electricity plan.
+- The configuration includes provider fee and VAT calculations applied to the base ENTSO-E price. Adjust these constants in the script section to match your actual electricity plan.
 
 ## 4. List of Available Sensors
 
@@ -367,62 +367,62 @@ logger:
 
 ### General Questions
 
-**Q: Is this project free?**
-A: Yes, the software is MIT licensed. ENTSO-E API is free with registration.
+- [ ] **Q: Is this project free?**
+<br>A: Yes, the software is MIT licensed. ENTSO-E API is free with registration.
 
-**Q: Which countries are supported?**
-A: All 35+ European countries covered by ENTSO-E.
+- [ ] **Q: Which countries are supported?**
+<br>A: All 35+ European countries covered by ENTSO-E.
 
-**Q: How often are prices updated?**
-A: Every 15 minutes during normal operation, with daily refresh at midnight. Next-day data fetched at 14:00.
+- [ ] **Q: How often are prices updated?**
+<br>A: Every 15 minutes during normal operation, with daily refresh at midnight. Next-day data fetched at 14:00.
 
-**Q: Do I need a separate ESP32 for each country?**
-A: Yes, each device monitors one area code.
+- [ ] **Q: Do I need a separate ESP32 for each country?**
+<br>A: Yes, each device monitors one area code.
 
-**Q: What ESPHome version is required?**
-A: ESPHome 2025.12.0 or newer is REQUIRED for v3.1.1.
+- [ ] **Q: What ESPHome version is required?**
+<br>A: ESPHome 2025.12.0 or newer is REQUIRED for v3.1.1.
 
-**Q: Where do I edit the credentials?**
-A: Only WiFi credentials go in secrets.yaml. All other credentials must be edited directly in the main YAML file.
+- [ ] **Q: Where do I edit the credentials?**
+<br>A: Only WiFi credentials go in secrets.yaml. All other credentials must be edited directly in the main YAML file.
 
 ### Configuration Questions
 
-**Q: What's the difference between secrets.yaml and the main YAML?**
-A: secrets.yaml stores WiFi credentials only. The main YAML contains all other configuration.
+- [ ] **Q: What's the difference between secrets.yaml and the main YAML?**
+<br>A: secrets.yaml stores WiFi credentials only. The main YAML contains all other configuration.
 
-**Q: How do I find my country area code?**
-A: See the table in Section 2 of this wiki.
+- [ ] **Q: How do I find my country area code?**
+<br>A: See the table in Section 2 of this wiki.
 
-**Q: What timezone format should I use?**
-A: Use standard IANA format like "Europe/Berlin".
+- [ ] **Q: What timezone format should I use?**
+<br>A: Use standard IANA format like "Europe/Berlin".
 
-**Q: How do I generate an API encryption key?**
-A: Use ESPHome dashboard or run: `python3 -c "import os; print(os.urandom(24).hex())"`
+- [ ] **Q: How do I generate an API encryption key?**
+<br>A: Use ESPHome dashboard or run: `python3 -c "import os; print(os.urandom(24).hex())"`
 
 ### v3.1.1 Specific Questions
 
-**Q: What is new in v3.1.1?**
-A: Next-day price forecasting, data pipeline isolation, watchdog protection, boot recovery, and new next-day sensors.
+- [ ] **Q: What is new in v3.1.1?**
+<br>A: Next-day price forecasting, data pipeline isolation, watchdog protection, boot recovery, and new next-day sensors.
 
-**Q: How does next-day forecasting work?**
-A: The device fetches next-day prices at 14:00 when ENTSO-E publishes day-ahead data. Next-day data is cleared at 23:59:55.
+- [ ] **Q: How does next-day forecasting work?**
+<br>A: The device fetches next-day prices at 14:00 when ENTSO-E publishes day-ahead data. Next-day data is cleared at 23:59:55.
 
-**Q: What is data pipeline isolation?**
-A: Today's and next-day data are completely separate. Today's data remains stable even during next-day updates.
+- [ ] **Q: What is data pipeline isolation?**
+<br>A: Today's and next-day data are completely separate. Today's data remains stable even during next-day updates.
 
-**Q: What is boot recovery?**
-A: If the device reboots between 14:00-23:00, it automatically attempts to fetch next-day prices.
+- [ ] **Q: What is boot recovery?**
+<br>A: If the device reboots between 14:00-23:00, it automatically attempts to fetch next-day prices.
 
 ### Migration Questions
 
-**Q: Can I upgrade from v2.3.5 directly?**
-A: Yes, v3.1.1 is a direct replacement.
+- [ ] **Q: Can I upgrade from v2.3.5 directly?**
+<br>A: Yes, v3.1.1 is a direct replacement.
 
-**Q: Will my automations break?**
-A: No, all existing sensors continue to work unchanged.
+- [ ] **Q: Will my automations break?**
+<br>A: No, all existing sensors continue to work unchanged.
 
-**Q: Do I need new secrets?**
-A: No, secrets.yaml only contains WiFi credentials.
+- [ ] **Q: Do I need new secrets?**
+<br>A: No, secrets.yaml only contains WiFi credentials.
 
 ## 7. Advanced Configuration
 
