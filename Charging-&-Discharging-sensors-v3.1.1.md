@@ -97,6 +97,28 @@ The stability sensors solve a critical problem in real-world automation:
 
 ---
 
+### ⏱️ Stability & Precision Logic
+Unlike standard template sensors that recalculate every time a single price changes, the **Stability Sensors** in Block 1 are designed specifically for hardware safety.
+
+* **The 15-Minute Offset:** By refreshing at **XX:15** rather than exactly on the hour, the system allows external APIs (like ENTSO-E) to finish their updates. This prevents "flickering" where a switch might turn on and then immediately off because the price data was still settling at 00:00.
+* **Event-Driven Overrides:** While the primary schedule is every hour at :15, the sensors will also trigger immediately if:
+    1. Home Assistant restarts.
+    2. A fresh ENTSO-E price JSON is successfully fetched (e.g., if data arrives at 00:08, the sensor updates at 00:08).
+
+---
+
+### 🔍 Which Sensor to Use?
+* **For Dashboards:** Use `binary_sensor.optimal_discharging_time_state`. It shows the "live" status of whether you should be discharging right now.
+* **For Automations:** Use `sensor.optimal_discharging_next_period_start_time`. Using a fixed timestamp as a trigger is far more reliable for Tasmota/ESP32 devices than watching a binary "on/off" state which might flutter during data reloads.
+
+---
+
+### 🕒 Midnight Transition FAQ
+**What happens at 00:00?**
+The sensors hold their previous state until a trigger occurs. If your API fetches new data at **00:05**, the sensors update immediately at **00:05**. If the API is late, the `time_pattern` trigger serves as a safety net, forcing a recalculation at **00:15** regardless of whether new data arrived.
+
+---
+
 ## 🚀 Recommended Usage Patterns
 
 To get the most out of this sensor configuration, follow these best practices for automation design and system integration.
