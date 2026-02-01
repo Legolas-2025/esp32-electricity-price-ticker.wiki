@@ -27,7 +27,7 @@ This documentation complements the main [README](../blob/main/v4.2.0/README.md) 
 - [v4.2.0 Release Info](../blob/main/v4.2.0/Release%20info%20v4.2.0.md) - Detailed release notes
 - [v4.2.0 entsoe_storage_v2.h](../blob/main/v4.2.0/entsoe_storage_v2.h) - NVS storage helper
 - [v4.2.0 entsoe_http_idf.h](../blob/main/v4.2.0/entsoe_http_idf.h) - HTTP client helper
-- [v4.2.0 Required HA Automation for Next-Day HTTP Update 13_50–20_50](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20ENTSO-E%20v420%20Robust%20Next-Day%20HTTP%20Update%2013_50%E2%80%9320_50.yaml)
+- [v4.2.0 Required HA Automation for Next-Day HTTP Update 13:50–20:50](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20ENTSO-E%20v420%20Robust%20Next-Day%20HTTP%20Update%2013_50%E2%80%9320_50.yaml)
 - [v4.2.0 Required HA Automation for Midnight Promote, NVS Load & HTTP Fallback](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20Midnight%20Promote%20-%20NVS%20Load%20-%20HTTP%20Fallback.yaml)
 - [Releases](../releases)
 - [Issues](../issues)
