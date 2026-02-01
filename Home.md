@@ -506,11 +506,12 @@ If you improve automations, add examples to this Wiki so others can benefit.
 | Secrets Template | `v4.2.0/secrets_template.yaml` | v4.2.0 |
 | NVS Helper | `v4.2.0/entsoe_storage_v2.h` | v4.2.0 |
 | HTTP Helper | `v4.2.0/entsoe_http_idf.h` | v4.2.0 |
+| Next-day HTTP Update HA Automation | `v4.2.0/crucial_ha_automations/ENTSO-E v420 HA Automation - ENTSO-E v420 Robust Next-Day HTTP Update 13_50–20_50.yaml` | v4.2.0 |
+| Midnight promote, NVS, HTTP Fallback HA Automation | `v4.2.0/crucial_ha_automations/ENTSO-E v420 HA Automation - Midnight Promote - NVS Load - HTTP Fallback.yaml` | v4.2.0 |
 | README | `README.md` | v4.2.0 |
-| QUICKSTART | `v4.2.0/QUICKSTART.md` | v4.2.0 |
-| CHANGELOG | `v4.2.0/CHANGELOG.md` | v4.2.0 |
-| Release Notes | `v4.2.0/Release info v4.2.0.md` | v4.2.0 |
-| Legacy YAML - with rebooting flaw | `v3.5.0/entsoe-hass-compatible.yaml` | v3.5.0 |
+| QUICKSTART | `QUICKSTART.md` | v4.2.0 |
+| CHANGELOG | `CHANGELOG.md` | v4.2.0 |
+| Legacy YAML - with rebooting flaw | `entsoe-hass-compatible.yaml` | v3.5.0 |
 
 ---
 
