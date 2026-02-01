@@ -270,7 +270,9 @@ You will need:
    - Test NVS persistence by power cycling the device
 
 9. **⚠️ IMPORTANT: Add the two REQUIRED external Automations to Home Assistant**
-   - available in **v4.2.0/crucial_ha_automations** folder
+   - available in **v4.2.0/crucial_ha_automations** folder:
+     - [v4.2.0 Required HA Automation for Next-Day HTTP Update 13:50–20:50](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20ENTSO-E%20v420%20Robust%20Next-Day%20HTTP%20Update%2013_50%E2%80%9320_50.yaml)
+     - [v4.2.0 Required HA Automation for Midnight Promote, NVS Load & HTTP Fallback](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20Midnight%20Promote%20-%20NVS%20Load%20-%20HTTP%20Fallback.yaml)
 
 ---
 
