@@ -1,7 +1,6 @@
 # ESP32 Electricity Price Ticker – Wiki Home Page
 
 Welcome to the Wiki for the **ESP32 Electricity Price Ticker** project.  
-This documentation complements the main [README](../blob/main/v4.2.0/README.md) and [CHANGELOG](../blob/main/v4.2.0/CHANGELOG.md) files in the v4.2.0 release.
 
 > **Current Stable Version: v4.2.0**  
 > v4.2.0 is a **major framework migration release** that definitively resolves the random reboots that v3.5.0 attempted to fix. Key changes include:
@@ -19,12 +18,11 @@ This documentation complements the main [README](../blob/main/v4.2.0/README.md) 
 
 ### v4.2.0 Release Files (Current Stable)
 - [Repository Home](../)
-- [v4.2.0 README](../blob/main/v4.2.0/README.md) - Complete documentation
-- [v4.2.0 CHANGELOG](../blob/main/v4.2.0/CHANGELOG.md) - Version history
+- [v4.2.0 README](../blob/main/README.md) - Complete documentation
+- [v4.2.0 CHANGELOG](../blob/main/CHANGELOG.md) - Version history
 - [v4.2.0 entso-e-prices.yaml](../blob/main/v4.2.0/entso-e-prices.yaml) - Main configuration (ESP-IDF)
 - [v4.2.0 secrets_template.yaml](../blob/main/v4.2.0/secrets_template.yaml) - Secrets template
-- [v4.2.0 QUICKSTART](../blob/main/v4.2.0/QUICKSTART.md) - Quick setup guide
-- [v4.2.0 Release Info](../blob/main/v4.2.0/Release%20info%20v4.2.0.md) - Detailed release notes
+- [v4.2.0 QUICKSTART](../blob/main/QUICKSTART.md) - Quick setup guide
 - [v4.2.0 entsoe_storage_v2.h](../blob/main/v4.2.0/entsoe_storage_v2.h) - NVS storage helper
 - [v4.2.0 entsoe_http_idf.h](../blob/main/v4.2.0/entsoe_http_idf.h) - HTTP client helper
 - [v4.2.0 Required HA Automation for Next-Day HTTP Update 13:50–20:50](../blob/main/v4.2.0/crucial_ha_automations/ENTSO-E%20v420%20HA%20Automation%20-%20ENTSO-E%20v420%20Robust%20Next-Day%20HTTP%20Update%2013_50%E2%80%9320_50.yaml)
@@ -33,8 +31,7 @@ This documentation complements the main [README](../blob/main/v4.2.0/README.md) 
 - [Issues](../issues)
 - [Discussions](../discussions)
 
-### v3.5.0 Legacy Files (Previous Stable)
-- [v3.5.0 README](../blob/main/v3.5.0/README.md) - Previous version documentation
+### v3.5.0 Legacy Files (with rebooting issue at scheduled price update API call - but functionig)
 - [v3.5.0 entsoe-hass-compatible.yaml](../blob/main/v3.5.0/entsoe-hass-compatible.yaml) - Legacy configuration (Arduino)
 
 ---
@@ -313,7 +310,7 @@ Highlights:
 
 - **Control Entities**:
   - `button.entso_e_force_update` – Force today's update
-  - `button.entso_e_force_next_day_update` – Force next-day update (14:00–23:00 window)
+  - `button.entso_e_force_next_day_update` – Force next-day update (previously 14:00–23:00 window; 13:20 - 23:50 in v4.2.0)
 
 ---
 
@@ -339,7 +336,7 @@ If these pages don't exist yet, you can use this home page as the entry point an
 
 ## 8. Troubleshooting Guide
 
-For a more detailed troubleshooting section, see [v4.2.0 README – Troubleshooting](../blob/main/v4.2.0/README.md#10-troubleshooting).
+For a more detailed troubleshooting section, see [v4.2.0 README – Troubleshooting](../blob/main/README.md#10-troubleshooting).
 
 ### 8.1 Compilation Errors
 
