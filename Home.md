@@ -410,7 +410,7 @@ See the Wiki subpages:
 
 ## 8. Troubleshooting Guide
 
-For a more detailed troubleshooting section, see [v4.2.0 README – Troubleshooting](../blob/main/v4.2.0/README.md#10-troubleshooting).
+For a more detailed troubleshooting section, see v4.2.0 README – Troubleshooting.
 
 ### 8.1 Compilation Errors
 
@@ -519,7 +519,7 @@ Disable or revert to `INFO` once issues are resolved to reduce log noise.
 - **Q: How do I customize the update timing?**  
   **A:** Edit the two required automations in Home Assistant. You can change trigger times, add conditions, or modify retry logic to match your exact needs.
 
-For more detailed Q&A, see [v4.2.0 README – FAQ](../blob/main/v4.2.0/README.md#11-faq).
+For more detailed Q&A, see v4.2.0 README – FAQ.
 
 ---
 
