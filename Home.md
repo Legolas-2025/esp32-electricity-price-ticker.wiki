@@ -506,12 +506,11 @@ If you improve automations, add examples to this Wiki so others can benefit.
 | Secrets Template | `v4.2.0/secrets_template.yaml` | v4.2.0 |
 | NVS Helper | `v4.2.0/entsoe_storage_v2.h` | v4.2.0 |
 | HTTP Helper | `v4.2.0/entsoe_http_idf.h` | v4.2.0 |
-| README | `v4.2.0/README.md` | v4.2.0 |
+| README | `README.md` | v4.2.0 |
 | QUICKSTART | `v4.2.0/QUICKSTART.md` | v4.2.0 |
 | CHANGELOG | `v4.2.0/CHANGELOG.md` | v4.2.0 |
 | Release Notes | `v4.2.0/Release info v4.2.0.md` | v4.2.0 |
-| Legacy YAML | `v3.5.0/entsoe-hass-compatible.yaml` | v3.5.0 |
-| Legacy README | `v3.5.0/README.md` | v3.5.0 |
+| Legacy YAML - with rebooting flaw | `v3.5.0/entsoe-hass-compatible.yaml` | v3.5.0 |
 
 ---
 
