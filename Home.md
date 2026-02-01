@@ -323,10 +323,6 @@ You will need:
 
 ## 6. Sensors & Entities
 
-For a full list of sensors with detailed explanations, see:
-
-- [v4.2.0 README – #7 List of Available Sensors](../blob/main/v4.2.0/README.md)
-
 **All sensors from v3.5.0 are preserved in v4.2.0 with no changes to IDs or names.**
 
 Highlights:
@@ -396,21 +392,19 @@ This automation manages today's prices:
 
 ### 7.2 Example User Automations
 
-See the Wiki subpages (you can create/extend them as needed):
+See the Wiki subpages:
 
-- **[Automation Examples – Today vs. Tomorrow](./Automation-Examples-Today-vs-Tomorrow)**  
+- **Automation Examples – Today vs. Tomorrow**  
   § Example automations:
   - Run dishwasher at **cheapest hour today** or **cheapest hour tomorrow**
   - Charge EV when price is below a threshold or below tomorrow's average
 
-- **[Automation Examples – Status Monitoring](./Automation-Examples-Status-Monitoring)**  
+- **Automation Examples – Status Monitoring**  
   § Example automations:
   - Notify when:
     - Price update failed
     - Next-day data is still missing after 15:00
     - Daily update attempts exceed a threshold
-
-If these pages don't exist yet, you can use this home page as the entry point and add them over time.
 
 ---
 
