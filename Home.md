@@ -114,7 +114,7 @@ v4.2.0 requires two Home Assistant automations from `v4.2.0/crucial_ha_automatio
 - v4.2.0 with ESP-IDF **definitively resolves** the underlying stability issues
 - **Strongly recommended** if you experienced reboots with v3.5.0
 
-See [v4.2.0 CHANGELOG – 4.2.0](../blob/main/CHANGELOG.md#420---2026-02-01) for full technical details.
+See [v4.2.0 CHANGELOG – 4.2.0](../blob/main/CHANGELOG.md) for full technical details.
 
 ### v3.5.0 – Reboot-Free Stability (Legacy)
 
@@ -325,7 +325,7 @@ You will need:
 
 For a full list of sensors with detailed explanations, see:
 
-- [v4.2.0 README – List of Available Sensors](../blob/main/v4.2.0/README.md#7-list-of-available-sensors)
+- [v4.2.0 README – #7 List of Available Sensors](../blob/main/v4.2.0/README.md)
 
 **All sensors from v3.5.0 are preserved in v4.2.0 with no changes to IDs or names.**
 
