@@ -9,7 +9,7 @@ This documentation complements the main [README](../blob/main/v4.2.0/README.md) 
 > - **NVS Persistent Storage** for data survival across power cycles
 > - **Two Required Helper Files**: `entsoe_storage_v2.h` and `entsoe_http_idf.h`
 > - **Updated Secrets Structure** with `entsoe_` prefix convention
-> - **Two Required Helper Files**: available in folder v4.2.0/crucial_ha_automations/
+> - **Two REQUIRED external HA Automations**: available in folder v4.2.0/crucial_ha_automations/
 >
 > **Important**: Although v3.5.0 was released with the claim of fixing spontaneous reboots, the underlying issue required a framework migration to fully resolve. v4.2.0 with ESP-IDF definitively eliminates these reboots.
 
