@@ -146,47 +146,10 @@ A full 96-point 15-minute JSON string is typically **~650–750 chars**, so HA m
 
 ---
 
-## 3.3 Home Assistant: combine P1 + P2 + P3 into one sensor (optional)
+## 3.3 Home Assistant: combine P1 + P2 + P3 into one sensor - not possible
 
-If you still want a single combined JSON sensor in HA:
+**Important note:** Do not try to combine P1/P2/P3 into one template sensor, it will be too long for HA. The recommended approach is to consume P1/P2/P3 directly.
 
-**Today combined:**
-```yaml
-template:
-  - sensor:
-      - name: "ENTSO-E 15-min Prices JSON (Today, combined)"
-        unique_id: entsoe_15min_prices_json_today_combined
-        icon: mdi:code-json
-        state: >-
-          {% set p1 = states('text_sensor.entso_e_prices_json_15min_prices_kwh_p1') %}
-          {% set p2 = states('text_sensor.entso_e_prices_json_15min_prices_kwh_p2') %}
-          {% set p3 = states('text_sensor.entso_e_prices_json_15min_prices_kwh_p3') %}
-          {% if p1 in ['unknown','unavailable',''] or p2 in ['unknown','unavailable',''] or p3 in ['unknown','unavailable',''] %}
-            unknown
-          {% else %}
-            {{ p1 ~ p2 ~ p3 }}
-          {% endif %}
-```
-
-**Tomorrow combined:**
-```yaml
-template:
-  - sensor:
-      - name: "ENTSO-E 15-min Prices JSON (Tomorrow, combined)"
-        unique_id: entsoe_15min_prices_json_tomorrow_combined
-        icon: mdi:code-json
-        state: >-
-          {% set p1 = states('text_sensor.entso_e_prices_json_next_day_15min_prices_kwh_p1') %}
-          {% set p2 = states('text_sensor.entso_e_prices_json_next_day_15min_prices_kwh_p2') %}
-          {% set p3 = states('text_sensor.entso_e_prices_json_next_day_15min_prices_kwh_p3') %}
-          {% if p1 in ['unknown','unavailable',''] or p2 in ['unknown','unavailable',''] or p3 in ['unknown','unavailable',''] %}
-            unknown
-          {% else %}
-            {{ p1 ~ p2 ~ p3 }}
-          {% endif %}
-```
-
-**Important note:** even the combined sensor may still be too long for HA depending on limits. Using P1/P2/P3 directly is the most reliable approach.
 
 ---
 
